@@ -17,3 +17,30 @@ My Next Goals
 - Practise writing simple programs
 - Build my first small coding project
 - Improve my documentation skills
+
+ Project 1: Python Calculator
+
+ Description
+A beginner Python calculator that performs five mathematical operations.
+
+ Features
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+- Power (**)
+
+ Error Handling
+- Prevents division by zero
+- Handles invalid number input
+- Allows repeated calculations
+
+ Skills Practised
+- Python functions
+- If and elif statements
+- While loops
+- Try and except
+- User input and testing
+
+### What I Learned
+I learned how to create functions, test a program, handle errors and save changes to GitHub.
