@@ -1,5 +1,17 @@
 # My First Python Calculator
 
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    return a / b
+
 while True:
     try:
         num1 = float(input("Enter the first number: "))
@@ -7,14 +19,14 @@ while True:
         num2 = float(input("Enter the second number: "))
 
         if operator == "+":
-            print("Result:", num1 + num2)
+            print("Result:", add(num1, num2))
         elif operator == "-":
-            print("Result:", num1 - num2)
+            print("Result:", subtract(num1, num2))
         elif operator == "*":
-            print("Result:", num1 * num2)
+            print("Result:", multiply(num1, num2))
         elif operator == "/":
             if num2 != 0:
-                print("Result:", num1 / num2)
+                print("Result:", divide(num1, num2))
             else:
                 print("Error: Cannot divide by zero")
         else:
@@ -25,3 +37,4 @@ while True:
     again = input("Calculate again? (y/n): ")
     if again != "y":
         break
+
