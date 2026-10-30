@@ -23,6 +23,7 @@ I am a first-year Computer Science and AI student building skills in programming
 | [Number Guessing Game](projects/number-guessing-game/) | Guess the random number in 7 attempts | Random module, loops, input validation, mocking input |
 | [Password Checker](projects/password-checker/) | Scores password strength and gives improvement tips | String methods, tuples, security basics, pytest |
 | [To-Do List](projects/todo-list/) | Add, complete and delete tasks saved to a JSON file | File handling, JSON, lists and dictionaries, pytest |
+| [Unit Converter](projects/unit-converter/) | Converts length, weight and temperature | Dictionaries, base-unit conversion, parametrised pytest |
 
 ## Notes
 
@@ -40,7 +41,7 @@ py calculator.py
 
 ## Testing
 
-All four projects have unit tests.
+All five projects have unit tests.
 
 ```bash
 py -m pip install -r requirements-dev.txt
