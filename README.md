@@ -1,46 +1,34 @@
-My Year 1 Computer Science Portfolio
-About Me
-I am a first-year Computer Science student developing my programming and problem-solving skills.
+# CS Year 1 Portfolio
 
- Skills I Am Learning
-- Programming fundamentals
+A collection of Python projects, practice exercises, and notes from my first year studying Computer Science.
+
+## About Me
+
+I am a first-year Computer Science student building skills in programming, problem solving, algorithms, and version control.
+
+## Skills
+
+- Python programming
 - Problem solving and algorithms
-- GitHub and version control
-- Web development
-My Projects
-I will add my own university practice tasks and small projects here as I develop my skills.
+- Git and GitHub
+- Debugging and error handling
+- Documentation
 
-What I Have Learned
-I have learned how to create a GitHub repository, use a README file, and record changes using commits.
+## Projects
 
-My Next Goals
-- Practise writing simple programs
-- Build my first small coding project
-- Improve my documentation skills
+| Project | Description | Skills Used |
+|---|---|---|
+| [Python Calculator](projects/calculator/) | A command-line calculator supporting addition, subtraction, multiplication, division, and powers | Functions, loops, error handling, user input |
 
- Project 1: Python Calculator
+## How to Run
 
- Description
-A beginner Python calculator that performs five mathematical operations.
+```bash
+python projects/calculator/calculator.py
+```
 
- Features
-- Addition (+)
-- Subtraction (-)
-- Multiplication (*)
-- Division (/)
-- Power (**)
+## Learning Goals
 
- Error Handling
-- Prevents division by zero
-- Handles invalid number input
-- Allows repeated calculations
-
- Skills Practised
-- Python functions
-- If and elif statements
-- While loops
-- Try and except
-- User input and testing
-
-### What I Learned
-I learned how to create functions, test a program, handle errors and save changes to GitHub.
+- Build small Python projects
+- Learn object-oriented programming
+- Improve Git workflow with branches and pull requests
+- Write clearer technical documentation
