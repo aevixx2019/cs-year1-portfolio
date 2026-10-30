@@ -22,11 +22,13 @@ I am a first-year Computer Science and AI student building skills in programming
 | [Python Calculator](projects/calculator/) | Command-line calculator with five operations and unit tests | Functions, dictionaries, error handling, pytest |
 | [Number Guessing Game](projects/number-guessing-game/) | Guess the random number in 7 attempts | Random module, loops, input validation, mocking input |
 | [Password Checker](projects/password-checker/) | Scores password strength and gives improvement tips | String methods, tuples, security basics, pytest |
-| [To-Do List](projects/todo-list/) | Add, complete and delete tasks saved to a JSON file | File handling, JSON, lists and dictionaries |
+| [To-Do List](projects/todo-list/) | Add, complete and delete tasks saved to a JSON file | File handling, JSON, lists and dictionaries, pytest |
 
 ## Notes
 
 - [Git basics](notes/git-basics.md)
+- [Python basics](notes/python-basics.md)
+- [Testing with pytest](notes/testing.md)
 
 ## Running a Project
 
@@ -38,7 +40,7 @@ py calculator.py
 
 ## Testing
 
-The calculator, guessing game and password checker have unit tests.
+All four projects have unit tests.
 
 ```bash
 py -m pip install -r requirements-dev.txt
