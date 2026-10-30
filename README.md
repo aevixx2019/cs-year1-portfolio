@@ -24,6 +24,7 @@ I am a first-year Computer Science and AI student building skills in programming
 | [Password Checker](projects/password-checker/) | Scores password strength and gives improvement tips | String methods, tuples, security basics, pytest |
 | [To-Do List](projects/todo-list/) | Add, complete and delete tasks saved to a JSON file | File handling, JSON, lists and dictionaries, pytest |
 | [Unit Converter](projects/unit-converter/) | Converts length, weight and temperature | Dictionaries, base-unit conversion, parametrised pytest |
+| [Caesar Cipher](projects/caesar-cipher/) | Encrypts, decrypts and brute-forces messages | Character codes, modulo, cryptography basics, pytest |
 
 ## Notes
 
@@ -41,7 +42,7 @@ py calculator.py
 
 ## Testing
 
-All five projects have unit tests.
+All six projects have unit tests.
 
 ```bash
 py -m pip install -r requirements-dev.txt
