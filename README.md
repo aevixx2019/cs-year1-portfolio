@@ -12,23 +12,32 @@ I am a first-year Computer Science student building skills in programming, probl
 - Problem solving and algorithms
 - Git and GitHub
 - Debugging and error handling
+- Testing with pytest
 - Documentation
 
 ## Projects
 
 | Project | Description | Skills Used |
 |---|---|---|
-| [Python Calculator](projects/calculator/) | A command-line calculator supporting addition, subtraction, multiplication, division, and powers | Functions, loops, error handling, user input |
+| [Python Calculator](projects/calculator/) | Command-line calculator with five operations and unit tests | Functions, dictionaries, error handling, pytest |
+| [Number Guessing Game](projects/number-guessing-game/) | Guess the random number in 7 attempts | Random module, loops, input validation |
+| [Password Checker](projects/password-checker/) | Scores password strength and gives improvement tips | String methods, tuples, security basics |
+
+## Notes
+
+- [Git basics](notes/git-basics.md)
 
 ## How to Run
 
+Open a terminal in a project folder and run, for example:
+
 ```bash
-python projects/calculator/calculator.py
+py calculator.py
 ```
 
 ## Learning Goals
 
-- Build small Python projects
+- Build more small Python projects
 - Learn object-oriented programming
 - Improve Git workflow with branches and pull requests
 - Write clearer technical documentation
