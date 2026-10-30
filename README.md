@@ -22,6 +22,7 @@ I am a first-year Computer Science student building skills in programming, probl
 | [Python Calculator](projects/calculator/) | Command-line calculator with five operations and unit tests | Functions, dictionaries, error handling, pytest |
 | [Number Guessing Game](projects/number-guessing-game/) | Guess the random number in 7 attempts | Random module, loops, input validation |
 | [Password Checker](projects/password-checker/) | Scores password strength and gives improvement tips | String methods, tuples, security basics |
+| [To-Do List](projects/todo-list/) | Add, complete and delete tasks saved to a JSON file | File handling, JSON, lists and dictionaries |
 
 ## Notes
 
